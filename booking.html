@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Appointment — Dubai Sky Clinic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="booking.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="bk-nav">
+    <a href="index.html" class="bk-logo">
+      <img src="https://dubaiskyclinic.com/wp-content/uploads/2020/05/Trio-DSC-logo-transparent-1-300x151.png" alt="Dubai Sky Clinic" />
+    </a>
+    <div class="bk-nav-right">
+      <span class="bk-nav-help">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><circle cx="12" cy="17" r=".5" fill="currentColor"/></svg>
+        Need help? Call 04 355 8808
+      </span>
+      <a href="index.html" class="bk-back-link">← Back to Website</a>
+    </div>
+  </nav>
+
+  <!-- ── MAIN LAYOUT ── -->
+  <div class="bk-shell">
+
+    <!-- LEFT PANEL: Progress + Summary -->
+    <aside class="bk-sidebar">
+      <div class="bk-sidebar-inner">
+        <div class="bk-sidebar-top">
+          <p class="bk-clinic-label">Dubai Sky Clinic</p>
+          <h2 class="bk-sidebar-title">Book Your<br/><em>Appointment</em></h2>
+          <p class="bk-sidebar-sub">Complete the steps to secure your visit. We'll confirm via WhatsApp within minutes.</p>
+        </div>
+
+        <!-- Step Progress -->
+        <div class="bk-steps">
+          <div class="bk-step active" data-step="1">
+            <div class="bk-step-circle">
+              <span class="step-num">1</span>
+              <svg class="step-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            </div>
+            <div class="bk-step-info">
+              <span class="bk-step-label">Step 1</span>
+              <span class="bk-step-name">Choose Service</span>
+            </div>
+          </div>
+          <div class="bk-step-line"></div>
+          <div class="bk-step" data-step="2">
+            <div class="bk-step-circle">
+              <span class="step-num">2</span>
+              <svg class="step-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            </div>
+            <div class="bk-step-info">
+              <span class="bk-step-label">Step 2</span>
+              <span class="bk-step-name">Select Doctor</span>
+            </div>
+          </div>
+          <div class="bk-step-line"></div>
+          <div class="bk-step" data-step="3">
+            <div class="bk-step-circle">
+              <span class="step-num">3</span>
+              <svg class="step-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            </div>
+            <div class="bk-step-info">
+              <span class="bk-step-label">Step 3</span>
+              <span class="bk-step-name">Pick Date & Time</span>
+            </div>
+          </div>
+          <div class="bk-step-line"></div>
+          <div class="bk-step" data-step="4">
+            <div class="bk-step-circle">
+              <span class="step-num">4</span>
+              <svg class="step-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            </div>
+            <div class="bk-step-info">
+              <span class="bk-step-label">Step 4</span>
+              <span class="bk-step-name">Your Details</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Booking Summary Card -->
+        <div class="bk-summary" id="bookingSummary">
+          <h4 class="bk-summary-title">Appointment Summary</h4>
+          <div class="bk-summary-items">
+            <div class="bk-summary-item" id="sum-service" style="display:none">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 013 3v7a3 3 0 01-6 0V5a3 3 0 013-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2"/></svg>
+              <div><span class="sum-label">Service</span><span class="sum-value" id="sum-service-val">—</span></div>
+            </div>
+            <div class="bk-summary-item" id="sum-doctor" style="display:none">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              <div><span class="sum-label">Doctor</span><span class="sum-value" id="sum-doctor-val">—</span></div>
+            </div>
+            <div class="bk-summary-item" id="sum-date" style="display:none">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              <div><span class="sum-label">Date & Time</span><span class="sum-value" id="sum-date-val">—</span></div>
+            </div>
+          </div>
+          <div class="bk-summary-empty" id="sumEmpty">Your selections will appear here.</div>
+        </div>
+
+        <!-- Clinic Info -->
+        <div class="bk-clinic-info">
+          <div class="bk-info-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Level 21, BurJuman Business Tower, Dubai</span>
+          </div>
+          <div class="bk-info-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <span>Mon–Sun · 8:00 AM – 8:00 PM</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- RIGHT PANEL: Step Content -->
+    <main class="bk-main">
+
+      <!-- ── STEP 1: Choose Service ── -->
+      <section class="bk-panel active" id="step1">
+        <div class="bk-panel-header">
+          <h3 class="bk-panel-title">What brings you in today?</h3>
+          <p class="bk-panel-sub">Select the treatment you're interested in. Not sure? Choose a general consultation.</p>
+        </div>
+        <div class="service-search-wrap">
+          <svg class="service-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          <input type="text" id="serviceSearch" class="service-search" placeholder="Search treatments..." />
+        </div>
+        <div class="services-list" id="servicesList">
+          <!-- populated by JS -->
+        </div>
+        <div class="bk-panel-footer">
+          <div></div>
+          <button class="bk-btn-next" id="next1" disabled onclick="goToStep(2)">
+            Continue to Doctor Selection
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ── STEP 2: Select Doctor ── -->
+      <section class="bk-panel" id="step2">
+        <div class="bk-panel-header">
+          <h3 class="bk-panel-title">Choose your doctor</h3>
+          <p class="bk-panel-sub">Our certified specialists are ready to help. You can also let us assign the best available doctor.</p>
+        </div>
+        <div class="doctors-grid" id="doctorsGrid">
+          <!-- populated by JS -->
+        </div>
+        <div class="bk-panel-footer">
+          <button class="bk-btn-back" onclick="goToStep(1)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+            Back
+          </button>
+          <button class="bk-btn-next" id="next2" disabled onclick="goToStep(3)">
+            Continue to Date & Time
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ── STEP 3: Date & Time ── -->
+      <section class="bk-panel" id="step3">
+        <div class="bk-panel-header">
+          <h3 class="bk-panel-title">Pick a date & time</h3>
+          <p class="bk-panel-sub">All slots shown in Dubai time (GST, UTC+4). We're open every day of the week.</p>
+        </div>
+        <div class="datetime-wrap">
+          <!-- Calendar -->
+          <div class="calendar-wrap">
+            <div class="cal-header">
+              <button class="cal-nav" id="calPrev">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <h4 class="cal-month-label" id="calMonthLabel"></h4>
+              <button class="cal-nav" id="calNext">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+            </div>
+            <div class="cal-weekdays">
+              <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+            </div>
+            <div class="cal-grid" id="calGrid"></div>
+          </div>
+          <!-- Time Slots -->
+          <div class="timeslot-wrap">
+            <h4 class="timeslot-label" id="timeslotLabel">Select a date to see available times</h4>
+            <div class="timeslots" id="timeslots"></div>
+          </div>
+        </div>
+        <div class="bk-panel-footer">
+          <button class="bk-btn-back" onclick="goToStep(2)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+            Back
+          </button>
+          <button class="bk-btn-next" id="next3" disabled onclick="goToStep(4)">
+            Continue to Your Details
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ── STEP 4: Patient Details ── -->
+      <section class="bk-panel" id="step4">
+        <div class="bk-panel-header">
+          <h3 class="bk-panel-title">Your details</h3>
+          <p class="bk-panel-sub">We'll use this to confirm your appointment and send reminders via WhatsApp.</p>
+        </div>
+        <form class="bk-form" id="patientForm" onsubmit="return false">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name <span class="req">*</span></label>
+              <input type="text" id="f-first" placeholder="Ahmed" required />
+            </div>
+            <div class="form-group">
+              <label>Last Name <span class="req">*</span></label>
+              <input type="text" id="f-last" placeholder="Al Mansouri" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone / WhatsApp <span class="req">*</span></label>
+              <div class="phone-input-wrap">
+                <span class="phone-flag">🇦🇪 +971</span>
+                <input type="tel" id="f-phone" placeholder="50 123 4567" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" id="f-email" placeholder="ahmed@email.com" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group full">
+              <label>Patient Type <span class="req">*</span></label>
+              <div class="patient-type-row">
+                <label class="radio-card">
+                  <input type="radio" name="patientType" value="new" checked />
+                  <div class="radio-card-inner">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+                    <span class="rc-title">New Patient</span>
+                    <span class="rc-sub">First visit to our clinic</span>
+                  </div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="patientType" value="returning" />
+                  <div class="radio-card-inner">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    <span class="rc-title">Returning Patient</span>
+                    <span class="rc-sub">I've visited before</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group full">
+              <label>Insurance Provider <span class="optional">(optional)</span></label>
+              <select id="f-insurance">
+                <option value="">Select your insurance (if applicable)</option>
+                <option>Daman (National Health Insurance)</option>
+                <option>AXA Gulf</option>
+                <option>Bupa Arabia</option>
+                <option>Cigna</option>
+                <option>MetLife</option>
+                <option>Allianz Care</option>
+                <option>Orient Insurance</option>
+                <option>Other</option>
+                <option>Self-Pay (No Insurance)</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group full">
+              <label>Additional Notes <span class="optional">(optional)</span></label>
+              <textarea id="f-notes" placeholder="Any concerns, allergies, or special requests we should know about..." rows="3"></textarea>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group full">
+              <label class="checkbox-label">
+                <input type="checkbox" id="f-consent" required />
+                <span>I agree to receive appointment confirmation and reminders via WhatsApp and SMS. <a href="#">Privacy Policy</a></span>
+              </label>
+            </div>
+          </div>
+        </form>
+        <div class="bk-panel-footer">
+          <button class="bk-btn-back" onclick="goToStep(3)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+            Back
+          </button>
+          <button class="bk-btn-submit" id="submitBtn" onclick="submitBooking()">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.5 10.6a19.79 19.79 0 01-3.07-8.67A2 2 0 012.4.98h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.4a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 15.4v1.52z"/></svg>
+            Confirm Appointment
+          </button>
+        </div>
+      </section>
+
+      <!-- ── STEP 5: Confirmation ── -->
+      <section class="bk-panel" id="step5">
+        <div class="confirmation-wrap">
+          <div class="confirm-icon-ring">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+          </div>
+          <h3 class="confirm-title font-display">Appointment Requested!</h3>
+          <p class="confirm-sub">Thank you, <strong id="confirm-name">—</strong>. Your appointment request has been received. We'll send a confirmation to your WhatsApp within a few minutes.</p>
+
+          <div class="confirm-details" id="confirmDetails"></div>
+
+          <div class="confirm-note">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.527 5.848L0 24l6.327-1.501A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.681-.516-5.204-1.415l-.374-.221-3.755.892.924-3.653-.243-.384A9.934 9.934 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            <p>A WhatsApp message has been prepared for you. <a href="#" id="waConfirmLink" target="_blank">Tap here to send it →</a></p>
+          </div>
+
+          <div class="confirm-actions">
+            <a href="index.html" class="bk-btn-back-home">← Back to Website</a>
+            <button class="bk-btn-next" onclick="resetBooking()">Book Another Appointment</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Mobile Progress Bar -->
+  <div class="mobile-progress">
+    <div class="mp-track">
+      <div class="mp-fill" id="mpFill" style="width:25%"></div>
+    </div>
+    <span class="mp-label" id="mpLabel">Step 1 of 4 — Choose Service</span>
+  </div>
+
+  <script src="booking.js"></script>
+</body>
+</html>

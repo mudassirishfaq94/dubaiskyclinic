@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dubai Sky Clinic — Premium Dental Excellence in Dubai</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Cormorant Garamond', 'serif'],
+            body: ['DM Sans', 'sans-serif'],
+          },
+          colors: {
+            navy: { DEFAULT: '#0A1628', light: '#0F2044', soft: '#152B52' },
+            gold: { DEFAULT: '#C9A96E', light: '#E0C99A', dark: '#A8833F' },
+            cream: '#F8F5F0',
+            'off-white': '#FAFAF8',
+          },
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-body bg-off-white text-navy overflow-x-hidden">
+
+  <!-- ═══ TOP BAR ═══ -->
+  <div class="topbar">
+    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+      <span class="text-sm tracking-widest uppercase opacity-80">Dubai Health Authority Licensed</span>
+      <div class="flex items-center gap-8">
+        <a href="tel:+97143558808" class="flex items-center gap-2 text-sm hover:opacity-100 opacity-80 transition-opacity">
+          <svg class="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          04 355 8808
+        </a>
+        <a href="http://wa.link/zsssgy" target="_blank" class="topbar-cta">Book Appointment →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav id="navbar" class="navbar">
+    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center h-20">
+      <a href="/" class="flex items-center gap-3">
+        <img src="https://dubaiskyclinic.com/wp-content/uploads/2020/05/Trio-DSC-logo-transparent-1-300x151.png" alt="Dubai Sky Clinic" class="h-12 brightness-0 invert" />
+      </a>
+      <ul class="hidden lg:flex items-center gap-10 nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#doctors">Our Team</a></li>
+        <li><a href="#locations">Locations</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+      <a href="booking.html" class="nav-btn hidden lg:inline-flex items-center gap-2">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+        Book Now
+      </a>
+      <button id="menuToggle" class="lg:hidden text-white p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="mobile-menu hidden lg:hidden">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#doctors">Our Team</a>
+      <a href="#locations">Locations</a>
+      <a href="#reviews">Reviews</a>
+      <a href="http://wa.link/zsssgy" class="mobile-book-btn">Book Appointment</a>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section id="hero" class="hero-section">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="max-w-7xl mx-auto px-6 hero-content">
+      <div class="hero-text-block reveal">
+        <p class="hero-eyebrow">Dubai's Trusted Dental Excellence · 20+ Years</p>
+        <h1 class="hero-headline font-display">
+          Your Perfect<br/>
+          <em>Smile</em> Begins<br/>
+          Here
+        </h1>
+        <p class="hero-sub">World-class dental care 21 floors above Dubai, combining advanced technology with compassionate specialists who put your comfort first.</p>
+        <div class="hero-actions">
+          <a href="booking.html" class="btn-primary">Book Your Appointment</a>
+          <a href="#services" class="btn-outline">Explore Services</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item">
+            <span class="trust-number counter" data-target="20">0</span><span class="text-gold">+</span>
+            <span class="trust-label">Years Experience</span>
+          </div>
+          <div class="trust-divider"></div>
+          <div class="trust-item">
+            <span class="trust-number counter" data-target="15000">0</span><span class="text-gold">+</span>
+            <span class="trust-label">Smiles Transformed</span>
+          </div>
+          <div class="trust-divider"></div>
+          <div class="trust-item">
+            <span class="trust-number">5.0</span>
+            <span class="trust-label">Google Rating</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image-block reveal reveal-delay">
+        <div class="hero-image-frame">
+          <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/04/DSCPHOTO-1024x683.jpg" alt="Dubai Sky Clinic Interior" class="hero-img" />
+          <div class="hero-badge">
+            <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <div>
+              <span class="block text-xs font-semibold text-white">DHA Licensed</span>
+              <span class="block text-[10px] text-white/70">Dubai Health Authority</span>
+            </div>
+          </div>
+          <div class="hero-rating-badge">
+            <div class="flex gap-0.5 mb-1">
+              <svg class="w-3 h-3 text-gold fill-gold" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="w-3 h-3 text-gold fill-gold" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="w-3 h-3 text-gold fill-gold" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="w-3 h-3 text-gold fill-gold" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="w-3 h-3 text-gold fill-gold" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <span class="text-xs font-semibold text-white">403+ Reviews</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT STRIP ═══ -->
+  <section id="about" class="about-strip">
+    <div class="max-w-7xl mx-auto px-6 py-20 grid lg:grid-cols-2 gap-16 items-center">
+      <div class="reveal">
+        <p class="section-label">Who We Are</p>
+        <h2 class="section-title font-display">Seek Diagnosis &amp; Treatment From <em>Dubai's Best</em></h2>
+        <p class="section-body mt-6">Dubai Sky Clinic by Trio Dental Center is one of the most trusted and awarded dental clinics in Dubai, celebrated for expert care and breathtaking skyline views from the 21st floor of BurJuman Business Tower.</p>
+        <p class="section-body mt-4">Our mission is to deliver high-quality dental treatments using the latest dental technology and innovative techniques — giving every patient the smile they deserve.</p>
+        <div class="flex flex-wrap gap-4 mt-8">
+          <div class="about-chip">✦ Latest Technology</div>
+          <div class="about-chip">✦ Certified Specialists</div>
+          <div class="about-chip">✦ 20+ Years Experience</div>
+          <div class="about-chip">✦ DHA Licensed</div>
+        </div>
+        <a href="http://wa.link/zsssgy" target="_blank" class="btn-primary mt-8 inline-block">Book a Consultation</a>
+      </div>
+      <div class="reveal reveal-delay about-visual">
+        <div class="about-image-wrap">
+          <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/04/DSCPHOTO-1024x683.jpg" alt="Dubai Sky Clinic" />
+          <div class="about-hours-card">
+            <svg class="w-5 h-5 text-gold mb-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <span class="block text-xs uppercase tracking-widest text-gold mb-1">Open Daily</span>
+            <span class="block font-display text-xl font-semibold">8:00 AM – 8:00 PM</span>
+            <span class="block text-sm opacity-70 mt-1">Monday – Sunday</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SERVICES ═══ -->
+  <section id="services" class="services-section">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="section-header reveal">
+        <p class="section-label text-gold">What We Offer</p>
+        <h2 class="section-title font-display text-white">World-Class <em>Dental Services</em></h2>
+        <p class="section-body text-white/60 max-w-xl mx-auto mt-4">From routine care to advanced cosmetic procedures, our specialists deliver excellence in every treatment.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal" data-delay="0">
+          <div class="service-icon-wrap">
+            <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/02/BRACES-e1744201704718.png" alt="Braces" />
+          </div>
+          <h3>Metal / Ceramic Braces</h3>
+          <p>Precision orthodontic solutions for perfect alignment.</p>
+          <span class="service-arrow">→</span>
+        </div>
+        <div class="service-card reveal" data-delay="1">
+          <div class="service-icon-wrap">
+            <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/02/ALIGNERS.png" alt="Aligners" />
+          </div>
+          <h3>Clear Aligners</h3>
+          <p>Invisible, comfortable, and effective teeth straightening.</p>
+          <span class="service-arrow">→</span>
+        </div>
+        <div class="service-card reveal" data-delay="2">
+          <div class="service-icon-wrap">
+            <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/02/TEETH-WHITENING.png" alt="Whitening" />
+          </div>
+          <h3>Teeth Whitening</h3>
+          <p>Professional whitening for a brilliantly bright smile.</p>
+          <span class="service-arrow">→</span>
+        </div>
+        <div class="service-card reveal" data-delay="3">
+          <div class="service-icon-wrap">
+            <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/02/VENEERS.png" alt="Veneers" />
+          </div>
+          <h3>Veneers</h3>
+          <p>Ultra-thin porcelain shells for a perfect, natural look.</p>
+          <span class="service-arrow">→</span>
+        </div>
+        <div class="service-card reveal" data-delay="4">
+          <div class="service-icon-wrap">
+            <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/02/DENTAL-IMPLANTS.png" alt="Implants" />
+          </div>
+          <h3>Dental Implants</h3>
+          <p>Permanent, life-like tooth replacement solutions.</p>
+          <span class="service-arrow">→</span>
+        </div>
+        <div class="service-card reveal" data-delay="5">
+          <div class="service-icon-wrap">
+            <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/02/TMJ-treatment.png" alt="TMJ" />
+          </div>
+          <h3>TMJ Treatment</h3>
+          <p>Relief from jaw pain and temporomandibular disorders.</p>
+          <span class="service-arrow">→</span>
+        </div>
+        <div class="service-card reveal" data-delay="6">
+          <div class="service-icon-wrap">
+            <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/02/CLEANING.png" alt="Cleaning" />
+          </div>
+          <h3>Dental Cleaning</h3>
+          <p>Comprehensive prophylaxis for optimal oral health.</p>
+          <span class="service-arrow">→</span>
+        </div>
+        <div class="service-card reveal" data-delay="7">
+          <div class="service-icon-wrap">
+            <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/02/RCT.png" alt="Root Canal" />
+          </div>
+          <h3>Root Canal Treatment</h3>
+          <p>Painless endodontic therapy to save your natural tooth.</p>
+          <span class="service-arrow">→</span>
+        </div>
+        <div class="service-card reveal" data-delay="8">
+          <div class="service-icon-wrap">
+            <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/02/CROWN-AND-BRIDGES.png" alt="Crowns" />
+          </div>
+          <h3>Crowns &amp; Bridges</h3>
+          <p>Durable restorations that look and feel completely natural.</p>
+          <span class="service-arrow">→</span>
+        </div>
+        <div class="service-card reveal" data-delay="9">
+          <div class="service-icon-wrap">
+            <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/02/GUM-TREATMENT.png" alt="Gum" />
+          </div>
+          <h3>Gum Treatment</h3>
+          <p>Expert periodontal care for healthy gums and bone.</p>
+          <span class="service-arrow">→</span>
+        </div>
+        <div class="service-card reveal" data-delay="10">
+          <div class="service-icon-wrap">
+            <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/02/EXO.png" alt="Extraction" />
+          </div>
+          <h3>Wisdom Tooth Extraction</h3>
+          <p>Safe and precise removal with minimal discomfort.</p>
+          <span class="service-arrow">→</span>
+        </div>
+        <div class="service-card reveal" data-delay="11">
+          <div class="service-icon-wrap">
+            <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/02/PEDIATRIC-DENTISTRY.png" alt="Pediatric" />
+          </div>
+          <h3>Pediatric Dentistry</h3>
+          <p>Gentle, child-friendly dental care from day one.</p>
+          <span class="service-arrow">→</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ DOCTORS ═══ -->
+  <section id="doctors" class="doctors-section">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="section-header reveal">
+        <p class="section-label">Our Specialists</p>
+        <h2 class="section-title font-display">Certified &amp; Globally <em>Recognized Doctors</em></h2>
+        <p class="section-body max-w-xl mx-auto mt-4 text-navy/60">Our team of experienced specialists provide professional services with a warm, friendly approach — collaborating to deliver the best treatment outcome.</p>
+      </div>
+      <div class="doctors-track-wrap">
+        <div class="doctors-track" id="doctorsTrack">
+          <div class="doctor-card">
+            <div class="doctor-img-wrap">
+              <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/04/DAN.jpg" alt="Dr. Rabih Abi Nader" loading="lazy" />
+              <div class="doctor-overlay">
+                <a href="http://wa.link/zsssgy" target="_blank" class="doctor-book-btn">Book Appointment</a>
+              </div>
+            </div>
+            <div class="doctor-info">
+              <h4 class="font-display text-lg font-semibold">Dr. Rabih Abi Nader</h4>
+              <p>Oral Surgeon &amp; Implantologist</p>
+            </div>
+          </div>
+          <div class="doctor-card">
+            <div class="doctor-img-wrap">
+              <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/04/DMR.jpg" alt="Dr. Maximilian Riewer" loading="lazy" />
+              <div class="doctor-overlay">
+                <a href="http://wa.link/zsssgy" target="_blank" class="doctor-book-btn">Book Appointment</a>
+              </div>
+            </div>
+            <div class="doctor-info">
+              <h4 class="font-display text-lg font-semibold">Dr. Maximilian Riewer</h4>
+              <p>General Dentist</p>
+            </div>
+          </div>
+          <div class="doctor-card">
+            <div class="doctor-img-wrap">
+              <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/04/DRM.jpg" alt="Dr. Rabih Mahfouz" loading="lazy" />
+              <div class="doctor-overlay">
+                <a href="http://wa.link/zsssgy" target="_blank" class="doctor-book-btn">Book Appointment</a>
+              </div>
+            </div>
+            <div class="doctor-info">
+              <h4 class="font-display text-lg font-semibold">Dr. Rabih Mahfouz</h4>
+              <p>Specialist Orthodontist</p>
+            </div>
+          </div>
+          <div class="doctor-card">
+            <div class="doctor-img-wrap">
+              <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/04/DWA.jpg" alt="Dr. Wael Arabi" loading="lazy" />
+              <div class="doctor-overlay">
+                <a href="http://wa.link/zsssgy" target="_blank" class="doctor-book-btn">Book Appointment</a>
+              </div>
+            </div>
+            <div class="doctor-info">
+              <h4 class="font-display text-lg font-semibold">Dr. Wael Arabi</h4>
+              <p>Specialist Endodontist</p>
+            </div>
+          </div>
+          <div class="doctor-card">
+            <div class="doctor-img-wrap">
+              <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/04/DVP.jpg" alt="Dr. Vladimir Pijevcevic" loading="lazy" />
+              <div class="doctor-overlay">
+                <a href="http://wa.link/zsssgy" target="_blank" class="doctor-book-btn">Book Appointment</a>
+              </div>
+            </div>
+            <div class="doctor-info">
+              <h4 class="font-display text-lg font-semibold">Dr. Vladimir Pijevcevic</h4>
+              <p>General Dentist</p>
+            </div>
+          </div>
+          <div class="doctor-card">
+            <div class="doctor-img-wrap">
+              <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/04/DAF.jpg" alt="Dr. Amal Fahmy" loading="lazy" />
+              <div class="doctor-overlay">
+                <a href="http://wa.link/zsssgy" target="_blank" class="doctor-book-btn">Book Appointment</a>
+              </div>
+            </div>
+            <div class="doctor-info">
+              <h4 class="font-display text-lg font-semibold">Dr. Amal Fahmy</h4>
+              <p>General Dentist</p>
+            </div>
+          </div>
+          <div class="doctor-card">
+            <div class="doctor-img-wrap">
+              <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/11/dsk.png" alt="Dr. Sari Al Khoumassi" loading="lazy" />
+              <div class="doctor-overlay">
+                <a href="http://wa.link/zsssgy" target="_blank" class="doctor-book-btn">Book Appointment</a>
+              </div>
+            </div>
+            <div class="doctor-info">
+              <h4 class="font-display text-lg font-semibold">Dr. Sari Al Khoumassi</h4>
+              <p>General Dentist</p>
+            </div>
+          </div>
+          <div class="doctor-card">
+            <div class="doctor-img-wrap">
+              <img src="https://dubaiskyclinic.com/wp-content/uploads/2026/01/C_DAG.jpg" alt="Dr. Antoine Ghorayeb" loading="lazy" />
+              <div class="doctor-overlay">
+                <a href="http://wa.link/zsssgy" target="_blank" class="doctor-book-btn">Book Appointment</a>
+              </div>
+            </div>
+            <div class="doctor-info">
+              <h4 class="font-display text-lg font-semibold">Dr. Antoine Ghorayeb</h4>
+              <p>Cosmetic &amp; Restorative Dentist</p>
+            </div>
+          </div>
+        </div>
+        <div class="doctors-nav">
+          <button id="docPrev" class="doc-nav-btn" aria-label="Previous">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <button id="docNext" class="doc-nav-btn" aria-label="Next">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ LOCATIONS ═══ -->
+  <section id="locations" class="locations-section">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="section-header reveal">
+        <p class="section-label text-gold">Find Us</p>
+        <h2 class="section-title font-display text-white">Our Dental <em>Locations</em></h2>
+      </div>
+      <div class="locations-grid">
+        <div class="location-card reveal">
+          <div class="location-img">
+            <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/04/BUSINESS-BAY.jpeg" alt="Business Bay" />
+            <div class="location-tag">Sister Clinic</div>
+          </div>
+          <div class="location-body">
+            <h3 class="font-display text-2xl font-semibold">Trio Dental Center</h3>
+            <p class="location-area">Business Bay, Dubai</p>
+            <p class="location-address">Business Bay, Dubai, UAE</p>
+            <a href="https://triodentalcenter.com/" target="_blank" class="location-link">Visit Website →</a>
+          </div>
+        </div>
+        <div class="location-card reveal reveal-delay featured-location">
+          <div class="location-img">
+            <img src="https://dubaiskyclinic.com/wp-content/uploads/2025/04/DSCPHOTO-1024x683.jpg" alt="BurJuman" />
+            <div class="location-tag featured-tag">Main Clinic</div>
+          </div>
+          <div class="location-body">
+            <h3 class="font-display text-2xl font-semibold">Dubai Sky Clinic</h3>
+            <p class="location-area">BurJuman, Dubai</p>
+            <p class="location-address">Level 21, BurJuman Business Tower, Al Mankhool Rd., Dubai, UAE</p>
+            <div class="flex gap-4 mt-4 flex-wrap">
+              <a href="tel:+97143558808" class="location-link">📞 04 355 8808</a>
+              <a href="https://maps.google.com/?q=BurJuman+Business+Tower+Dubai" target="_blank" class="location-link">📍 View on Map →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ REVIEWS ═══ -->
+  <section id="reviews" class="reviews-section">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="section-header reveal">
+        <p class="section-label">Patient Stories</p>
+        <h2 class="section-title font-display">What Our <em>Patients Say</em></h2>
+        <div class="flex justify-center items-center gap-3 mt-4">
+          <div class="flex gap-1">
+            <svg class="w-5 h-5 text-gold fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 text-gold fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 text-gold fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 text-gold fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 text-gold fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <span class="font-semibold text-navy">5.0</span>
+          <span class="text-navy/50 text-sm">Based on 403 Google Reviews</span>
+        </div>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"This clinic is very beautiful and the most important staff is very professional. They managed to find the reason for my pain when other clinics couldn't. 100% worth the price."</p>
+          <div class="review-author">
+            <div class="review-avatar">M</div>
+            <div>
+              <span class="block font-semibold text-sm">Meko Amiranashvili</span>
+              <span class="block text-xs text-navy/50">Verified Google Review</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card reveal reveal-delay">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Well explained, excellently executed and almost zero pain. Definitely a place I recommend — and that's although I'm extremely scared of dentists."</p>
+          <div class="review-author">
+            <div class="review-avatar">A</div>
+            <div>
+              <span class="block font-semibold text-sm">Anke Wunschel</span>
+              <span class="block text-xs text-navy/50">Verified Google Review</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card reveal reveal-delay-2">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Truly the best in Dubai. Dr. Max, doctors, nurses and staff are all professionals. I have been a patient of Sky Clinic for 11 years — an amazing patient experience every time."</p>
+          <div class="review-author">
+            <div class="review-avatar">M</div>
+            <div>
+              <span class="block font-semibold text-sm">Maher Achcar</span>
+              <span class="block text-xs text-navy/50">Verified Google Review · 11 years patient</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Excellent experience. Professional and courteous staff. Dr. Wael is someone out of this world. Experience, follow-up, care and empathy are too little to describe him."</p>
+          <div class="review-author">
+            <div class="review-avatar">M</div>
+            <div>
+              <span class="block font-semibold text-sm">Mona Motawe</span>
+              <span class="block text-xs text-navy/50">Verified Google Review</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CTA BANNER ═══ -->
+  <section class="cta-section">
+    <div class="cta-overlay"></div>
+    <div class="max-w-4xl mx-auto px-6 text-center relative z-10 reveal">
+      <p class="section-label text-gold">Ready to Transform Your Smile?</p>
+      <h2 class="font-display text-4xl md:text-5xl lg:text-6xl font-light text-white mt-2">
+        Book Your <em>Free</em><br/>Consultation Today
+      </h2>
+      <p class="text-white/70 mt-6 text-lg max-w-xl mx-auto">Join over 15,000 patients who've trusted Dubai Sky Clinic with their most valuable asset — their smile.</p>
+      <div class="flex justify-center gap-4 mt-10 flex-wrap">
+        <a href="booking.html" class="btn-primary-lg">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.527 5.848L0 24l6.327-1.501A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.681-.516-5.204-1.415l-.374-.221-3.755.892.924-3.653-.243-.384A9.934 9.934 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          WhatsApp Us Now
+        </a>
+        <a href="tel:+97143558808" class="btn-outline-white">Call 04 355 8808</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="max-w-7xl mx-auto px-6 pt-16 pb-10">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="https://dubaiskyclinic.com/wp-content/uploads/2020/05/Trio-DSC-logo-transparent-1-1024x516.png" alt="Dubai Sky Clinic" class="h-14 brightness-0 invert mb-4 opacity-90" />
+          <p class="text-sm text-white/50 max-w-xs leading-relaxed">Dubai Sky Clinic is a brand of Trio Dental Center LLC — a licensed healthcare provider in the Emirate of Dubai under the regulation of the Dubai Health Authority (DHA).</p>
+          <div class="flex gap-4 mt-6">
+            <a href="#" class="social-icon" aria-label="Facebook">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Twitter">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+            </a>
+            <a href="http://wa.link/zsssgy" class="social-icon" aria-label="WhatsApp">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.527 5.848L0 24l6.327-1.501A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.681-.516-5.204-1.415l-.374-.221-3.755.892.924-3.653-.243-.384A9.934 9.934 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5 class="footer-heading">Services</h5>
+          <ul class="footer-links">
+            <li><a href="https://dubaiskyclinic.com/veneers-in-dubai/">Veneers</a></li>
+            <li><a href="https://dubaiskyclinic.com/cosmetic-dentistry/">Cosmetic Dentistry</a></li>
+            <li><a href="https://dubaiskyclinic.com/implantology/">Dental Implants</a></li>
+            <li><a href="https://dubaiskyclinic.com/orthodontics/">Orthodontics</a></li>
+            <li><a href="https://dubaiskyclinic.com/teeth-whitening/">Teeth Whitening</a></li>
+            <li><a href="https://dubaiskyclinic.com/periodontics/">Periodontics</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5 class="footer-heading">Clinic</h5>
+          <ul class="footer-links">
+            <li><a href="https://dubaiskyclinic.com/about/">About Us</a></li>
+            <li><a href="https://dubaiskyclinic.com/our-team-3/">Our Team</a></li>
+            <li><a href="https://dubaiskyclinic.com/services/">All Services</a></li>
+            <li><a href="http://wa.link/zsssgy" target="_blank">Book Appointment</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5 class="footer-heading">Contact</h5>
+          <ul class="footer-links">
+            <li class="text-white/50 text-sm leading-relaxed">2109 – Level 21<br/>BurJuman Business Tower<br/>Al Mankhool Rd., Dubai, UAE</li>
+            <li class="mt-3"><a href="tel:+97143558808" class="text-gold hover:text-gold/80">04 355 8808</a></li>
+            <li><a href="mailto:trio.burjuman@triodentaluae.com" class="break-all">trio.burjuman@triodentaluae.com</a></li>
+            <li class="mt-2 text-white/50 text-sm">Mon–Sun: 8:00AM – 8:00PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="text-white/30 text-sm">© 2025 Dubai Sky Clinic by Trio Dental Center LLC. All rights reserved. DHA Licensed.</p>
+        <p class="text-white/20 text-xs mt-1">Redesigned with ♥ for better patient experience</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="http://wa.link/zsssgy" target="_blank" class="wa-float" aria-label="WhatsApp">
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.527 5.848L0 24l6.327-1.501A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.681-.516-5.204-1.415l-.374-.221-3.755.892.924-3.653-.243-.384A9.934 9.934 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
